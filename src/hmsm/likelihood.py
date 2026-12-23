@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : src/hmsm/likelihood.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Joint likelihood by constrained continuous-time forward recursion (SAP section 4).
 
 Between observed contacts / known care transitions the care setting is fixed,

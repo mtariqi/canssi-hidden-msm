@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : src/hmsm/validation.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Temporal validation (proposal 'Evaluation and validation'; SAP section 7).
 
 Outcomes at horizon t for patient i:

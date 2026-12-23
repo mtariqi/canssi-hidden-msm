@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : scripts/05_fit_empirical.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Fit the proposed model and comparators to the (synthetic) analytic cohort.
 
 Training cohort = index years before `holdout_from_year`; the later-calendar

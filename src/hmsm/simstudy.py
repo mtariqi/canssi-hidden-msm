@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : src/hmsm/simstudy.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Simulation study (proposal: 'Evaluation and validation'; SAP section 6).
 
 Design: 2 cohort sizes x 2 indicator discrimination levels x 2 observation

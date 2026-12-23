@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : scripts/08_budget_plan.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Budget plan, monthly cash-flow, timeline (Gantt) and compute estimate.
 
 Inputs : budget/budget_items.csv (from the CANSSI Ontario application),

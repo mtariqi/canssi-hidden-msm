@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : scripts/00_make_synthetic_ices.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Create SYNTHETIC ICES-style linked tables (DAD, NACRS, OHIP, RPDB).
 
 No real data are used or required. Output: data/synthetic/*.parquet|csv

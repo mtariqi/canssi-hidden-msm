@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : scripts/01_build_cohort.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Build the analytic cohort from the (synthetic) linked tables under the locked protocol.
 
 Outputs: data/derived/{covariates,events}.csv.gz, results/tables/T1_cohort_flow.csv,

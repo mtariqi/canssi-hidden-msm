@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : scripts/07_sensitivity.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Sensitivity analyses on the training cohort (SAP sections 1, 4, 5, 9).
 
   quadrature : log-likelihood at the mode with 7 / 15 / 25 Gauss-Hermite nodes

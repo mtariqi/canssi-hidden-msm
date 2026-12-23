@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : src/hmsm/cohort.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Synthetic ICES-style linked tables and the protocol-locked cohort builder.
 
 IMPORTANT: everything produced by `make_synthetic_ices` is SYNTHETIC. Table and

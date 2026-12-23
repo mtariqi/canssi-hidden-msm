@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : R/fit_stan.R
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 # HMC fit of the hidden multi-state model with cmdstanr (SAP section 5).
 # STATUS: written for the approved secure environment; NOT executed in the
 # development sandbox. Requires: cmdstanr, posterior, jsonlite, and CmdStan.

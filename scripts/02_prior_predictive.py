@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : scripts/02_prior_predictive.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Prior predictive check of baseline log-rate priors (SAP section 5) + state diagram.
 
 Draws parameters from the prior and summarises implied 365-day death and
