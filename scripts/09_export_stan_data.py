@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : scripts/09_export_stan_data.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Export the training cohort as Stan data (JSON) + Laplace-mode inits for R/fit_stan.R."""
 import json, os, sys
 import numpy as np, pandas as pd, yaml

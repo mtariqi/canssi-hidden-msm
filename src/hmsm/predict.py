@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : src/hmsm/predict.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Standardised predictions and primary estimands (SAP section 7).
 
 For each patient covariate profile and each quadrature value of a *new-patient*

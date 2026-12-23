@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : src/hmsm/simulate.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Data-generating process for simulation studies (SAP section 6).
 
 Generates, in order: covariates, random effects, initial instability, latent

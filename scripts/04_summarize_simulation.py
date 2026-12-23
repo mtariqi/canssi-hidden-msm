@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : scripts/04_summarize_simulation.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Summarise simulation output: bias, RMSE, coverage, width with Monte Carlo SEs.
 
 Outputs results/tables/T3_sim_performance.csv, T4_sim_convergence.csv,

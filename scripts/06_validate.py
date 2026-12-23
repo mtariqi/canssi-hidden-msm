@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : canssi-hidden-msm
+# File        : scripts/06_validate.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Temporal validation on the later-calendar holdout cohort (SAP section 7).
 
 IPCW Brier scores, calibration-in-the-large / slope, decile calibration plots,
